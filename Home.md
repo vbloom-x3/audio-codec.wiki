@@ -86,7 +86,7 @@ BLOS is optimized for:
 
 Typical compression percentages are 1-6% depending on content complexity.
 
-## 🛠️ Building from Source
+## Building from Source
 
 ### Dependencies
 ```bash
@@ -101,7 +101,7 @@ make clean    # Clean build artifacts
 make install  # Install to system (optional)
 ```
 
-## 📄 License
+## License
 
 BLOS is released under the **GNU GPL v3.0 License** - see the LICENSE file for details.
 
