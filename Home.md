@@ -9,7 +9,6 @@ BLOS is a lossless audio codec that provides:
 *   **High Compression Efficiency**: Leverages LPC prediction and Rice coding for compact representation
 *   **Low Computational Complexity**: Fast encoding and decoding suitable for real-time applications
 *   **Transient Handling**: Smart escape mechanism for handling transients and large residuals
-*   **Open and Royalty-Free**: MIT/Apache-style licensed codebase
 *   **Stereo Support**: Mid/Side (M/S) stereo encoding for better compression
 
 ## Quick Start
