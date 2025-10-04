@@ -2,7 +2,7 @@
 
 **BLOS** is a modern, open-source, efficient audio codec designed for high-quality audio compression with low computational complexity. It combines Linear Predictive Coding (LPC) with Rice coding and innovative transient bypass to achieve good compression ratios while maintaining audio quality.
 
-## 🎯 Overview
+## Overview
 
 BLOS is a lossless audio codec that provides:
 
@@ -12,7 +12,7 @@ BLOS is a lossless audio codec that provides:
 *   **Open and Royalty-Free**: MIT/Apache-style licensed codebase
 *   **Stereo Support**: Mid/Side (M/S) stereo encoding for better compression
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - GCC compiler
@@ -36,7 +36,7 @@ libblos input.wav output.blos
 libblos -d input.blos output.wav
 ```
 
-## 📁 File Format
+## File Format
 
 ### Global Header (32 bytes)
 ```
@@ -57,7 +57,7 @@ Offset  Size    Description
 - **Coefficients**: Double-precision LPC coefficients
 - **Residuals**: Rice-coded residuals with escape sequences
 
-## 🏗️ Architecture
+## Architecture
 
 ### Key Features
 
@@ -76,7 +76,7 @@ Offset  Size    Description
 5. **Rice Encoding**: Efficient residual compression with escape handling
 6. **Bit Packing**: Compact binary representation
 
-## 📊 Performance
+## Performance
 
 BLOS is optimized for:
 
@@ -93,9 +93,6 @@ Typical compression percentages are 1-6% depending on content complexity.
 # Ubuntu/Debian
 sudo apt-get install libsndfile1-dev build-essential
 
-# macOS
-brew install libsndfile
-```
 
 ### Compilation
 ```bash
