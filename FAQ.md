@@ -1,4 +1,4 @@
-### FAQ — BLOS
+# FAQ — BLOS
 
 ## What platforms does this run on?
 Currently tested on Linux (x86_64). Should compile on other UNIX-like systems; Windows support is possible with a compatible toolchain.
